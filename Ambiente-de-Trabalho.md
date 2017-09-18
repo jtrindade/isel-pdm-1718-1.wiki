@@ -13,7 +13,7 @@ Confirmar que tem instalado o JDK 8:
 
 Caso o comando falhe ou indique uma versão de Java anterior à 8, deve [descarregar](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) e instalar uma versão mais recente. Veja aqui as [instruções para Ubuntu e Linux Mint](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa).
 
-Descarregar e instalar a versão actual de [Android Studio](https://developer.android.com/studio/index.html).
+Descarregar e instalar a versão actual (2.3.x) de [Android Studio](https://developer.android.com/studio/index.html).
 * Recomenda-se que escolha uma directoria de instalação que não contenha caracteres fora da gama básica do ASCII.
 * Instalar as opções Android Studio, Android SDK e Android Virtual Device
 * Na primeira execução, em "SDK Components Setup" seleccionar também "Android Virtual Device"
